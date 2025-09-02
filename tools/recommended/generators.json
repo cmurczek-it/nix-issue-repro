@@ -1,0 +1,9 @@
+{
+  "generators": {
+    "ng-app-generator": {
+      "factory": "./src/generators/ng-app-generator/ng-app-generator",
+      "schema": "./src/generators/ng-app-generator/schema.json",
+      "description": "ng-app-generator generator"
+    }
+  }
+}
